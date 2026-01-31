@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A0E7004-445F-4A29-B87D-D0DD308D9B26}|Geometrydashy\\Geometrydashy.vcxproj|C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A0E7004-445F-4A29-B87D-D0DD308D9B26}|Geometrydashy\\Geometrydashy.vcxproj|solutionrelative:Geometrydashy\\player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A0E7004-445F-4A29-B87D-D0DD308D9B26}|Geometrydashy\\Geometrydashy.vcxproj|C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A0E7004-445F-4A29-B87D-D0DD308D9B26}|Geometrydashy\\Geometrydashy.vcxproj|solutionrelative:Geometrydashy\\player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A0E7004-445F-4A29-B87D-D0DD308D9B26}|Geometrydashy\\Geometrydashy.vcxproj|C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A0E7004-445F-4A29-B87D-D0DD308D9B26}|Geometrydashy\\Geometrydashy.vcxproj|solutionrelative:Geometrydashy\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "player.h",
+              "DocumentMoniker": "C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\player.h",
+              "RelativeDocumentMoniker": "Geometrydashy\\player.h",
+              "ToolTip": "C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\player.h",
+              "RelativeToolTip": "Geometrydashy\\player.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-31T18:11:18.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "player.cpp",
+              "DocumentMoniker": "C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\player.cpp",
+              "RelativeDocumentMoniker": "Geometrydashy\\player.cpp",
+              "ToolTip": "C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\player.cpp",
+              "RelativeToolTip": "Geometrydashy\\player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-31T18:11:08.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\main.cpp",
+              "RelativeDocumentMoniker": "Geometrydashy\\main.cpp",
+              "ToolTip": "C:\\Users\\elman\\OneDrive\\Documents\\GitHub\\Geometry-dashy\\Geometrydashy\\Geometrydashy\\main.cpp",
+              "RelativeToolTip": "Geometrydashy\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-31T17:50:06.148Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

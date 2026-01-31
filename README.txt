@@ -1,0 +1,1 @@
+The purpose of this game is to learn basic principle of OpenGL with a copy of Geometry Dash 
